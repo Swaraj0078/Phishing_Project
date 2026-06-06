@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="This website is develop for identify the safety of url.">
     <meta name="keywords" content="phishing url,phishing,cyber security,machine learning,classifier,python">
-    <meta name="author" content="VAIBHAV BICHAVE">
+   
 
     <!-- BootStrap -->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
@@ -18,6 +18,10 @@
 </head>
 
 <body>
+
+<form action="/logout">
+<button style="float:right;margin-top:-120px;border-radius: 10px;width:100px;color:aliceblue; background-color: transparent; border: 1px solid wheat;">Logout</button>
+</form>
     
 <div class=" container">
     <div class="row">
@@ -25,13 +29,16 @@
             <h2>PHISHING URL DETECTION</h2>
     
             <br>
-            <form action="/" method ="post">
+            <form action="/protected_area" method ="post">
                 <input type="text" class="form__input" name ='url' id="url" placeholder="Enter URL" required="" />
                 <label for="url" class="form__label">URL</label>
                 <button class="button" role="button" >Check here</button>
             </form>
+        
+      
            
     </div>
+    
     
     <div class="col-md" id="form2">
         
@@ -45,7 +52,6 @@
     </div> 
 </div>
 <br>
-<p>©2021 VAIBHAV BICHAVE</p>
 </div>
 
     <!-- JavaScript -->
@@ -80,6 +86,7 @@
             }
         
     </script>
+
     
 </body>
 
